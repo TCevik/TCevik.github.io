@@ -1,1 +1,0 @@
-chrome.tabs.update({ url: "https://tctam.nl/search" });

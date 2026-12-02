@@ -15,8 +15,7 @@
             --color-card: #1e1e1e;
             --color-accent: #00ff66;
             --color-accent-hover: #33ff88;
-            --color-quizy-accent: #52873e;
-            --color-quizy-hover: #62a84d;
+
             --color-text-primary: #ffffff;
             --color-text-secondary: #a0a0a0;
             --font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -104,8 +103,7 @@
         }
 
         #header-right a.search-btn,
-        .ide-btn,
-        .quizy-btn {
+        .ide-btn {
             border: 1px solid var(--color-accent);
             padding: 6px 14px;
             border-radius: 20px;
@@ -137,18 +135,6 @@
             background: var(--color-accent);
             color: #121212;
             box-shadow: 0 0 15px rgba(0, 255, 102, 0.4);
-        }
-
-        .quizy-btn {
-            color: #ffffff;
-            background: linear-gradient(135deg, var(--color-quizy-accent) 0%, var(--color-quizy-hover) 100%);
-            border: none;
-            box-shadow: 0 4px 10px rgba(82, 135, 62, 0.2);
-        }
-
-        .quizy-btn:hover {
-            transform: translateY(-1px);
-            box-shadow: 0 6px 15px rgba(82, 135, 62, 0.4);
         }
 
         #menu-toggle {
@@ -268,21 +254,11 @@
             pointer-events: none;
         }
 
-        /* Special glow effect for the Quizy card to match its branding */
-        .card.quizy-card::before {
-            border-color: var(--color-quizy-hover);
-        }
-
         @media (hover: hover) and (pointer: fine) {
             .card:hover {
                 transform: translateY(-5px);
                 box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
                 border-color: var(--color-accent);
-            }
-
-            .card.quizy-card:hover {
-                border-color: var(--color-quizy-hover);
-                box-shadow: 0 20px 40px rgba(82, 135, 62, 0.2);
             }
 
             .card:hover::before {
@@ -312,10 +288,6 @@
             margin-right: 12px;
             color: var(--color-accent);
             font-size: 1.3rem;
-        }
-
-        .card.quizy-card h2 i {
-            color: var(--color-quizy-hover);
         }
 
         .card p {
@@ -474,7 +446,6 @@
                 Homepage</span></h1>
         <button id="menu-toggle" aria-label="Toggle Menu"><i class="fa-solid fa-bars"></i></button>
         <div id="header-right">
-            <a href="https://quizy.tctam.nl"><i class="fa-solid fa-graduation-cap"></i> Quizy</a>
             <a href="https://old.tctam.nl">Old Website</a>
             <a href="https://github.com/TCevik">GitHub</a>
 
@@ -549,17 +520,7 @@
                 </p>
             </div>
 
-            <div class="card quizy-card" data-size="1">
-                <h2><i class="fa-solid fa-graduation-cap"></i> TC_tam Quizy</h2>
-                <p>Learn smarter and get better grades! With <b>Quizy</b> you can create personalized quiz sets and
-                    practice through interactive Flashcards, Practice Tests, Spelling and Matching games. Save your
-                    progress
-                    securely via Google Drive.</p>
-                <div style="margin-top: 20px;">
-                    <a href="https://quizy.tctam.nl" class="quizy-btn"><i class="fa-solid fa-play"></i> <span>Open
-                            Quizy</span></a>
-                </div>
-            </div>
+
 
             <div class="card" data-size="1">
                 <h2><i class="fa-solid fa-book-open"></i> My Hobbies</h2>
