@@ -1166,6 +1166,38 @@
             gap: 12px;
         }
 
+        .social-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 14px;
+            margin-top: 22px;
+        }
+
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .social-links a:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+        }
+
+        .social-links img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
         footer {
             position: relative;
             z-index: 1;
@@ -1301,7 +1333,7 @@
 
         @media (max-width: 768px) {
             .menu {
-                display: none;
+                display: flex;
                 position: absolute;
                 top: 100%;
                 left: 0;
@@ -1311,10 +1343,18 @@
                 flex-direction: column;
                 padding: 16px;
                 gap: 8px;
+                opacity: 0;
+                transform: translateY(-10px);
+                pointer-events: none;
+                visibility: hidden;
+                transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
             }
 
             .menu.open {
-                display: flex;
+                opacity: 1;
+                transform: translateY(0);
+                pointer-events: auto;
+                visibility: visible;
             }
 
             .menu a {
@@ -1983,6 +2023,16 @@
                         <i class="fa-solid fa-clock-rotate-left"></i>
                         <span>old.tctam.nl</span>
                     </a>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.snapchat.com/add/tam.c071" target="_blank" rel="noopener noreferrer" title="Snapchat"><img src="/assets/social-media/snapchat.png" alt="Snapchat"></a>
+                    <a href="https://www.youtube.com/@Tamer-Cevik" target="_blank" rel="noopener noreferrer" title="YouTube"><img src="/assets/social-media/youtube.svg" alt="YouTube"></a>
+                    <a href="https://www.tiktok.com/@tc_tam" target="_blank" rel="noopener noreferrer" title="TikTok"><img src="/assets/social-media/tiktok.webp" alt="TikTok"></a>
+                    <a href="https://www.instagram.com/tamer.cevik123/" target="_blank" rel="noopener noreferrer" title="Instagram"><img src="/assets/social-media/instagram.png" alt="Instagram"></a>
+                    <a href="https://scratch.mit.edu/users/YT-TC_tam/" target="_blank" rel="noopener noreferrer" title="Scratch"><img src="/assets/social-media/scratch.png" alt="Scratch"></a>
+                    <a href="https://discord.gg/KfMHZRUaxy" target="_blank" rel="noopener noreferrer" title="Discord"><img src="/assets/social-media/discord.png" alt="Discord"></a>
+                    <a href="https://github.com/TCevik" target="_blank" rel="noopener noreferrer" title="GitHub"><img src="/assets/social-media/github.png" alt="Github"></a>
+                    <a href="https://x.com/YT_TC_tam" target="_blank" rel="noopener noreferrer" title="X"><img src="/assets/social-media/x.avif" alt="X"></a>
                 </div>
             </div>
         </section>
